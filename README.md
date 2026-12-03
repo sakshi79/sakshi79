@@ -14,11 +14,21 @@
 
 I build every piece of the robot learning loop: hardware that collects demonstrations, simulators that test policies fast, benchmarks that check whether a policy generalizes to new objects, and the policies themselves.
 
-**Open to** robot learning, ML and software engineering roles · happy to relocate.
+**Open to** robot learning, ML and software engineering roles · happy to relocate
 
 ---
 
 ### Robot learning
+
+**learned attention masking** · first-author paper, in preparation
+
+- **Zero-shot evaluation** on unseen YCB objects.
+- **Foundation models explored:** SAM3 for text-prompted object masks at test time, and DepthPro for a metric-depth channel in RGB-D training
+- **Environment bridge:** DepthPro runs in its own Python 3.12 environment, served into the Python 3.9 Diffusion Policy rollout loop.
+
+<sub>PyTorch · Diffusion Policy · robomimic · robosuite · MuJoCo · SAM3 & DepthPro via Hugging Face Transformers · NVIDIA A100 / RTX 5090</sub>
+
+<br>
 
 <a href="https://github.com/sakshi79/robomimic2d"><img src="https://github.com/sakshi79/robomimic2d/raw/master/assets/lift2d_demo.gif" width="380" align="right" alt="Lift2D demo"></a>
 
@@ -33,7 +43,7 @@ I build every piece of the robot learning loop: hardware that collects demonstra
 
 <br clear="right">
 
-<a href="https://github.com/sakshi79/robosuiteYCB"><img src="https://github.com/sakshi79/robosuiteYCB/raw/main/renders/pick_place_ycb/011_banana.png" width="380" align="left" alt="PickPlaceCan with a YCB banana in place of the can"></a>
+<a href="https://github.com/sakshi79/robosuiteYCB"><img src="https://github.com/sakshi79/robosuiteYCB/raw/main/renders/pick_place_ycb/011_banana.png" width="380" align="right" alt="PickPlaceCan with a YCB banana in place of the can"></a>
 
 **[robosuiteYCB](https://github.com/sakshi79/robosuiteYCB)**: adds the YCB object set to robosuite, so manipulation policies can be tested on objects they never saw in training.
 
@@ -43,7 +53,7 @@ I build every piece of the robot learning loop: hardware that collects demonstra
 
 <sub>robosuite · MuJoCo · Python</sub>
 
-<br clear="left">
+<br clear="right">
 
 **Also:** built a GELLO teleoperation rig for collecting demonstrations on a UR5 arm.
 
@@ -78,6 +88,8 @@ Each simulation is written twice: physics from scratch in NumPy with Pygame rend
 ### Toolbox
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-1F2937?style=flat-square)
 ![robosuite](https://img.shields.io/badge/robosuite-1F2937?style=flat-square)
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
