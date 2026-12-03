@@ -43,7 +43,7 @@ I build every piece of the robot learning loop: hardware that collects demonstra
 
 <br clear="right">
 
-<a href="https://github.com/sakshi79/robosuiteYCB"><img src="https://github.com/sakshi79/robosuiteYCB/raw/main/renders/pick_place_ycb/011_banana.png" width="380" align="right" alt="PickPlaceCan with a YCB banana in place of the can"></a>
+<a href="https://github.com/sakshi79/robosuiteYCB"><img src="assets/011_banana.png" width="380" align="right" alt="PickPlaceCan with a YCB banana in place of the can"></a>
 
 **[robosuiteYCB](https://github.com/sakshi79/robosuiteYCB)**: adds the YCB object set to robosuite, so manipulation policies can be tested on objects they never saw in training.
 
