@@ -24,7 +24,6 @@ I build every piece of the robot learning loop: hardware that collects demonstra
 
 - **Zero-shot evaluation** on unseen YCB objects.
 - **Foundation models explored:** SAM3 for text-prompted object masks at test time, and DepthPro for a metric-depth channel in RGB-D training
-- **Environment bridge:** DepthPro runs in its own Python 3.12 environment, served into the Python 3.9 Diffusion Policy rollout loop.
 
 <sub>PyTorch · Diffusion Policy · robomimic · robosuite · MuJoCo · SAM3 & DepthPro via Hugging Face Transformers · NVIDIA A100 / RTX 5090</sub>
 
