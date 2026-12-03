@@ -12,9 +12,9 @@
   <a href="mailto:sakshib.grads@gmail.com">Email</a>
 </p>
 
-I build every piece of the robot learning loop: hardware that collects demonstrations, simulators that test policies fast, and the policies themselves. Outside robotics, I build real-time vision and 3D apps in C++ and TypeScript.
+I build every piece of the robot learning loop: hardware that collects demonstrations, simulators that test policies fast, and the policies themselves. Outside robotics, I build real-time vision and 3D apps in C++ and Python.
 
-**Open to** robotics, ML and software engineering roles · happy to relocate anywhere
+**Open to** robotics, ML and software engineering roles · happy to relocate across the globe.
 
 ---
 
