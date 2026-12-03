@@ -54,7 +54,7 @@ I build every piece of the robot learning loop: hardware that collects demonstra
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/sakshi79/Augmented_Reality"><img src="https://github.com/sakshi79/sakshi79/tree/main/assets/ar_shaded_helix.png" width="100%" alt="OpenGL-shaded DNA helix rendered on a checkerboard"></a>
+<a href="https://github.com/sakshi79/Augmented_Reality"><img src="assets/ar_shaded_helix.png" width="100%" alt="OpenGL-shaded DNA helix rendered on a checkerboard"></a>
 <h4><a href="https://github.com/sakshi79/Augmented_Reality">Camera calibration & pose estimation</a></h4>
 Calibrates a camera from a checkerboard, estimates the target's 6-DoF pose with solvePnP every frame, and renders 3D objects locked to it, in wireframe or OpenGL-shaded mode. Also tracks any flat textured target using ORB features and a RANSAC homography.
 <br><sub>C++17 · OpenCV · OpenGL · GLFW · CMake</sub>
