@@ -20,7 +20,7 @@ I build every piece of the robot learning loop: hardware that collects demonstra
 
 ### Robot learning
 
-**learned attention masking** · first-author paper, in preparation
+**An attempt towards visual generalization.** · first-author paper, in preparation
 
 - **Zero-shot evaluation** on unseen YCB objects.
 - **Foundation models explored:** SAM3 for text-prompted object masks at test time, and DepthPro for a metric-depth channel in RGB-D training
