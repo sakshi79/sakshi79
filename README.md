@@ -68,7 +68,10 @@ Each simulation is written twice: physics from scratch in NumPy with Pygame rend
 </tr>
 </table>
 
-**Also:** [aefaalgo](https://pypi.org/project/aefaalgo/), a pip-installable Python implementation of the Artificial Electric Field Algorithm (Yadav et al.) · runner-up, Best Android XR App with Gemini Live API (Google DeepMind), MIT Reality Hack 2026
+**Also:**
+
+- [aefaalgo](https://pypi.org/project/aefaalgo/): a pip-installable Python implementation of the Artificial Electric Field Algorithm (Yadav et al.)
+- Runner-up, Best Android XR App with Gemini Live API (Google DeepMind), MIT Reality Hack 2026
 
 ---
 
