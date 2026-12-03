@@ -60,7 +60,8 @@ Browser game on a 3D globe: pick any place on Earth and explore it on foot over 
 <br><sub>TypeScript · three.js · Vite · Vitest · GitHub Actions</sub>
 </td>
 <td width="50%" valign="top">
-<!-- Demo GIF goes here once committed to video_effects/assets -->
+<a href="https://github.com/sakshi79/video_effects"><img src="https://github.com/sakshi79/video_effects/raw/HEAD/assets/effects_strip.png" width="100%" alt="Gradient magnitude, emboss and color-face effects"></a>
+<!-- TODO: add footage credit line here (creator + reel link) -->
 <h4><a href="https://github.com/sakshi79/video_effects">Real-time video effects</a></h4>
 Live webcam filters toggled from the keyboard: Sobel edges, gradient magnitude, emboss, blur-and-quantize, plus face-aware effects using Haar-cascade detection. An optimized blur runs about 6× faster than the naive version (0.79 s → 0.13 s per image).
 <br><sub>C++17 · OpenCV · CMake</sub>
