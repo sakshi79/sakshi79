@@ -14,7 +14,7 @@
 
 I build every piece of the robot learning loop: hardware that collects demonstrations, simulators that test policies fast, benchmarks that check whether a policy generalizes to new objects, and the policies themselves.
 
-**Open to** robot learning, ML and software engineering roles · happy to relocate anywhere
+**Open to** robot learning, ML and software engineering roles · happy to relocate.
 
 ---
 
