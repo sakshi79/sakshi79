@@ -16,7 +16,7 @@ I build every piece of the robot learning loop: hardware that collects demonstra
 <table>
   <tr>
     <td align="center"><img src="assets/OOD_unseen.gif" height = "200" width="200" alt="Policy grasping unseen YCB objects zero-shot"></a></td>
-    <td align="center"><a href="https://github.com/sakshi79/robomimic2d"><img src="assets/lift2d.gif" width="280" alt="Diffusion Policy rollout in RoboMimic2D"></a></td>
+    <td align="center"><a href="https://github.com/sakshi79/robomimic2d"><img src="assets/lift2d.gif" height = "200" width="200" alt="Diffusion Policy rollout in RoboMimic2D"></a></td>
     <td align="center"><a href="https://github.com/sakshi79/robosuiteYCB"><img src="assets/011_banana.png" width="380" align="right" alt="PSwapping YCB objects into robosuite PickPlace"></a></td>
   </tr>
   <tr>
