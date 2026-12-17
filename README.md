@@ -20,7 +20,7 @@ I build every piece of the robot learning loop: hardware that collects demonstra
     <td align="center"><a href="https://github.com/sakshi79/robosuiteYCB"><img src="assets/011_banana.png" width="380" align="right" alt="PSwapping YCB objects into robosuite PickPlace"></a></td>
   </tr>
   <tr>
-    <td align="center"><sub><b>Zero-shot on unseen objects</b></sub></td>
+    <td align="center"><sub><b>Zero-shot on unseen objects (Trained only on Lift) </b></sub></td>
     <td align="center"><sub><b>RoboMimic2D: Diffusion Policy from pixels</b></sub></td>
     <td align="center"><sub><b>robosuiteYCB: 37 objects, one argument</b></sub></td>
   </tr>
