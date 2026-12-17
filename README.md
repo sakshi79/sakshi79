@@ -30,18 +30,9 @@ I build every piece of the robot learning loop: hardware that collects demonstra
 
 ---
 
-### Robot learning
 
-**An attempt towards visual generalization.** · first-author paper, in preparation
 
-- **Zero-shot evaluation** on unseen YCB objects.
-- **Foundation models explored:** SAM3 for text-prompted object masks at test time, and DepthPro for a metric-depth channel in RGB-D training
-
-<sub>PyTorch · Diffusion Policy · robomimic · robosuite · MuJoCo · SAM3 & DepthPro via Hugging Face Transformers · NVIDIA A100 / RTX 5090</sub>
-
-<br>
-
-<a href="https://github.com/sakshi79/robomimic2d"><img src="https://github.com/sakshi79/robomimic2d/raw/master/assets/lift2d_demo.gif" width="380" align="right" alt="Lift2D demo"></a>
+<a href="https://github.com/sakshi79/robomimic2d"><img src="https://github.com/sakshi79/robomimic2d/raw/master/assets/stack2d.gif" width="380" align="right" alt="Lift2D demo"></a>
 
 **[RoboMimic2D](https://github.com/sakshi79/robomimic2d)**: a 2D manipulation benchmark that mirrors RoboMimic's task structure, so policy ideas can be tested in minutes instead of hours.
 
