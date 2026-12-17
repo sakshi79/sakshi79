@@ -21,7 +21,7 @@ I build every piece of the robot learning loop: hardware that collects demonstra
   </tr>
   <tr>
     <td align="center"><sub><b>Zero-shot on unseen objects (Trained only on Cube) </b></sub></td>
-    <td align="center"><sub><b>RoboMimic2D: Diffusion Policy from pixels</b></sub></td>
+    <td align="center"><sub><b>RoboMimic2D: 2D simulation env for policy learning</b></sub></td>
     <td align="center"><sub><b>robosuiteYCB: 37 objects, one argument</b></sub></td>
   </tr>
 </table>
