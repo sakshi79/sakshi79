@@ -13,6 +13,18 @@
 </p>
 
 I build every piece of the robot learning loop: hardware that collects demonstrations, simulators that test policies fast, benchmarks that check whether a policy generalizes to new objects, and the policies themselves.
+<table>
+  <tr>
+    <td align="center"><img src="assets/OOD_unseen.gif" width="280" alt="Policy grasping unseen YCB objects zero-shot"></a></td>
+    <td align="center"><a href="https://github.com/sakshi79/robomimic2d"><img src="assets/robomimic2d.gif" width="280" alt="Diffusion Policy rollout in RoboMimic2D"></a></td>
+    <td align="center"><a href="https://github.com/sakshi79/robosuiteYCB"><img src="assets/011_banana.png" width="380" align="right" alt="PSwapping YCB objects into robosuite PickPlace"></a></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Zero-shot on unseen objects</b></sub></td>
+    <td align="center"><sub><b>RoboMimic2D: Diffusion Policy from pixels</b></sub></td>
+    <td align="center"><sub><b>robosuiteYCB: 37 objects, one argument</b></sub></td>
+  </tr>
+</table>
 
 **Open to** robot learning, ML and software engineering roles
 
