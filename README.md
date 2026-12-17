@@ -12,7 +12,7 @@
   <a href="mailto:sakshib.grads@gmail.com">Email</a>
 </p>
 
-I build every piece of the robot learning loop: hardware that collects demonstrations, simulators that test policies fast, benchmarks that check whether a policy generalizes to new objects, and the policies themselves.
+I build every piece of the robot learning loop: hardware that collects demonstrations, simulators that test policies fast, benchmarks that check whether a policy generalizes to new objects, and the policies that generalize out-of-distribution.
 <table>
   <tr>
     <td align="center"><img src="assets/OOD_unseen.gif" height = "200" width="280" alt="Policy grasping unseen YCB objects zero-shot"></a></td>
